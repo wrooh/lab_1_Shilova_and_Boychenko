@@ -38,7 +38,7 @@ namespace Shilova_and_Boychenko
             c = 2 * (5 * x + 6 * y) / 5;
             string cStr = c.ToString();
             label2.Text = cStr;
-            return; // заканчиваем работу метода
+            return;
 
         }
 
